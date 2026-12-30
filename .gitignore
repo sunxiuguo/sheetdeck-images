@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.anki2*
+*.apkg
+*.xlsx
+*.png
+!examples/demo.xlsx
+!examples/demo.apkg

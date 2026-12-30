@@ -1,0 +1,4 @@
+anki==26.11
+Pillow==13.0.0
+XlsxWriter==3.3.5
+genanki==0.13.1
